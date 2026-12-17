@@ -1,0 +1,40 @@
+name: Worker practice validation
+
+on:
+  push:
+    branches:
+      - main
+      - "practice/**"
+    paths:
+      - "src/worker/**"
+      - ".github/workflows/worker-practice.yml"
+  pull_request:
+    paths:
+      - "src/worker/**"
+      - ".github/workflows/worker-practice.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-self-test:
+    name: Build and self-test (.NET 8)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Restore
+        run: dotnet restore src/worker/WorkerPractice.csproj
+
+      - name: Build
+        run: dotnet build src/worker/WorkerPractice.csproj --configuration Release --no-restore
+
+      - name: Run self-tests
+        run: dotnet run --project src/worker/WorkerPractice.csproj --configuration Release --no-build -- --self-test
