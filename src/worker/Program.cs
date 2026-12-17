@@ -183,6 +183,6 @@ internal static class Program
             "пустой результат фильтрации обрабатывается корректно");
 
         Console.WriteLine();
-        Console.WriteLine($"Самопроверка завершена: {passed}/7 тестов пройдены.");
+        Console.WriteLine($"Самопроверка завершена: {passed}/8 тестов пройдены.");
     }
 }
