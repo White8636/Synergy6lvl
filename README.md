@@ -88,7 +88,7 @@ dotnet run --project src/worker/WorkerPractice.csproj -- --self-test
 
 Также необходимо получить реквизиты ИП из официальных документов/ЕГРИП, заполнить ФИО и группу обучающегося, определить фактические даты, оформить договор, справку и аттестационный лист, перенести ответы в официальный Word-шаблон и загрузить комплект в ЭИОС.
 
-Все действия заведены отдельными GitHub Issues. Начинать следует с [мастер-плана](https://github.com/White8636/Synergy6lvl/issues/2). Полный реестр — [docs/REMAINING-TASKS.md](docs/REMAINING-TASKS.md).
+Все действия заведены отдельными GitHub Issues. Начинать следует с [мастер-плана](https://github.com/White8636/Synergy6lvl/issues/2). Полный реестр — [docs/REMAINING-TASKS.md](docs/REMAINING-TASKS.md). Дополнительно перед сдачей нужно закрыть [Issue #10 — перепроверка источников и фактических утверждений](https://github.com/White8636/Synergy6lvl/issues/10).
 
 ## 8. Поля, которые нельзя заполнять предположениями
 
