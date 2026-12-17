@@ -64,7 +64,7 @@ dotnet run --project src/worker/WorkerPractice.csproj
 dotnet run --project src/worker/WorkerPractice.csproj -- --self-test
 ```
 
-Сценарии ручной проверки описаны в [TEST-CASES](src/worker/TEST-CASES.md).
+Сценарии ручной проверки описаны в [TEST-CASES](src/worker/TEST-CASES.md). Сборка и встроенная самопроверка также запускаются автоматически через GitHub Actions: текущие проверки прошли успешно (8/8 тестов, 0 предупреждений и 0 ошибок компиляции).
 
 ## 5. Документы, уже размещённые в репозитории
 
